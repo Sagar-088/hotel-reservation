@@ -1,0 +1,68 @@
+# 🏨 Hotel Reservation Application (Java)
+
+A console-based **Hotel Reservation Application** built in Java, demonstrating strong **Object-Oriented Programming principles**, **data encapsulation**, and the use of **Collections, Exceptions, and Enumerations**.  
+
+This project allows customers to search for available rooms, make reservations, and manage bookings, while applying key Java concepts such as **interfaces, inheritance, encapsulation, polymorphism, static singletons, and exception handling**.
+
+---
+
+## ✨ Features
+- Create and manage hotel room reservations
+- Prevent double-booking of rooms
+- Customer account creation with **email validation (Regex)**
+- Search for available and recommended rooms
+- Store data in Collections to simulate a small in-memory database
+- Handle errors gracefully with Exceptions and try/catch blocks
+- Menu-driven console interface with **switch-case** navigation
+
+---
+
+## 📂 Project Structure
+
+### 🔹 Model Classes
+- **`IRoom` (Interface)** → Defines the contract for hotel rooms
+- **`Room` (Class)** → Implements `IRoom`, represents a standard hotel room
+- **`FreeRoom` (Class)** → Extends `Room`, represents a free room (example of inheritance & polymorphism)
+- **`Customer` (Class)** → Stores customer details (with **email regex validation**)
+- **`Reservation` (Class)** → Stores reservation details (with **check-in and check-out `Date` objects**)
+
+### 🔹 Service Classes
+- **`CustomerService`** → Manages customers
+- **`ReservationService`** → Manages rooms and reservations (singleton with static reference)
+- **`HotelResource`** → Provides access to services from the UI layer
+
+### 🔹 User Interface
+- **`MainMenu` & `AdminMenu`** → Console-driven UI using **switch-case** statements to handle input flow
+
+---
+
+## 🛠️ Key Java Concepts Demonstrated
+
+### ✅ Object-Oriented Programming
+- **Polymorphism with Interfaces** → `IRoom` implemented by `Room`
+- **Inheritance** → `FreeRoom` extends `Room`
+- **Encapsulation** → Private fields with getters/setters in `Customer`, `Room`, and `Reservation`
+- **Access Modifiers** → Example usage of `public`, `private`, and `final`
+- **toString Override** → Improved object descriptions for easier debugging
+
+### ✅ Data Processing & Storage
+- **Collections** → Used to store `Room`, `Customer`, and `Reservation` objects
+- **No Double Booking** → ReservationService ensures a room cannot be reserved twice for the same dates
+- **Loops (for/while)** → Used to search and process collections for available rooms
+- **Static Keyword** → Service classes are singletons (only one instance used across the application)
+
+### ✅ Core Java Concepts
+- **Regular Expressions** → Email validation in `Customer`
+- **Java Types** → Usage of `String`, `Double`, `Date`, and custom enums
+- **Dates** → `Reservation` uses `Date` objects for check-in and check-out
+- **Enumerations** → `RoomType` enum for room categories (e.g., SINGLE, DOUBLE)
+- **Exceptions** → Input validation and error handling with try/catch blocks
+- **Switch Statements** → Menu system for user interaction
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sagar-088/hotel-reservation.git
